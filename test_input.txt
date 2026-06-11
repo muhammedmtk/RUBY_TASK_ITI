@@ -1,0 +1,12 @@
+1
+Code review
+30
+2
+Deep work on Ruby
+45
+3
+Morning run
+20
+4
+Breakfast
+5
